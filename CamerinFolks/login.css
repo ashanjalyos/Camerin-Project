@@ -1,0 +1,386 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    overflow-x: hidden;
+    background: white;
+}
+
+a {
+    text-decoration: none;
+}
+
+.bgreg {
+    background-image: url("reg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 800px;
+    width: 100%;
+    border-radius: 20px;
+    margin-top: 18px;
+    padding: 35px 3%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.headd {
+    width: 47%;
+    max-width: 750px;
+    margin-left: auto;
+    margin-right: 0;
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.headd h1 {
+    color: #39D353;
+    font-size: 38px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+.headd p {
+    color: white;
+    font-size: 18px;
+}
+
+.reg {
+    width: 47%;
+    max-width: 750px;
+    margin-left: auto;
+    margin-right: 0;
+    padding: 35px 32px;
+    border: 2px solid #00d9ff;
+    border-radius: 25px;
+    background: linear-gradient(
+        to right,
+        #010248,
+        #231878,
+        #00C6FF
+    );
+    color: white;
+}
+
+.reg table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0 22px;
+    table-layout: fixed;
+}
+
+.reg td {
+    font-size: 19px;
+    vertical-align: middle;
+}
+
+.reg td:first-child {
+    width: 38%;
+}
+
+.reg td:last-child {
+    width: 62%;
+}
+
+.reg input[type="email"],
+.reg input[type="password"] {
+    width: 100%;
+    height: 48px;
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+    outline: none;
+}
+
+.reg input[type="checkbox"] {
+    cursor: pointer;
+}
+
+.reg a {
+    color: #39D353;
+    text-decoration: none;
+}
+
+.reg a:hover {
+    text-decoration: underline;
+}
+
+.button-row {
+    margin-top: 20px;
+    text-align: center;
+}
+
+.register-btn {
+    width: 100%;
+    max-width: 220px;
+    padding: 11px 25px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(
+        to right,
+        #8CE043,
+        #00C6FF
+    );
+    color: #071047;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.register-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px #00d9ff;
+}
+
+.reg h4 {
+    text-align: center;
+    font-size: 18px;
+    margin-top: 20px;
+    margin-bottom: 18px;
+}
+
+.or {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.or1,
+.or2 {
+    width: 250px;
+    max-width: 100%;
+    min-height: 48px;
+    padding: 10px;
+    border: 2px solid #00cfff;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.or1:hover,
+.or2:hover {
+    background-color: #00aeea;
+    transform: translateY(-3px);
+}
+
+.or1 img,
+.or2 img {
+    width: 25px;
+    height: 25px;
+    object-fit: contain;
+}
+
+.or p {
+    text-align: center;
+    margin-top: 18px;
+    font-size: 16px;
+}
+
+footer {
+    padding: 45px 20px 15px;
+    margin-top: 15px;
+}
+
+@media screen and (max-width: 1200px) {
+    .headd,
+    .reg {
+        width: 55%;
+    }
+}
+
+@media screen and (max-width: 991px) {
+    .bgreg {
+        min-height: auto;
+        padding: 50px 20px;
+    }
+
+    .headd {
+        width: 75%;
+        margin: 0 auto 30px;
+    }
+
+    .reg {
+        width: 75%;
+        margin: auto;
+        padding: 30px 25px;
+    }
+
+    .headd h1 {
+        font-size: 34px;
+    }
+
+    .reg td {
+        font-size: 17px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+    .bgreg {
+        min-height: auto;
+        padding: 40px 15px;
+        background-position: center;
+    }
+
+    .headd {
+        width: 100%;
+        max-width: 550px;
+        margin: 0 auto 25px;
+    }
+
+    .headd h1 {
+        font-size: 30px;
+    }
+
+    .headd p {
+        font-size: 15px;
+    }
+
+    .reg {
+        width: 100%;
+        max-width: 550px;
+        margin: auto;
+        padding: 25px 20px;
+        border-radius: 20px;
+    }
+
+    .reg table {
+        border-spacing: 0 18px;
+    }
+
+    .reg td {
+        font-size: 16px;
+    }
+
+    .reg td:first-child {
+        width: 35%;
+    }
+
+    .reg td:last-child {
+        width: 65%;
+    }
+
+    .reg input[type="email"],
+    .reg input[type="password"] {
+        height: 45px;
+        font-size: 14px;
+    }
+}
+
+@media screen and (max-width: 576px) {
+    .bgreg {
+        min-height: auto;
+        padding: 30px 12px;
+        border-radius: 12px;
+    }
+
+    .headd {
+        width: 100%;
+        margin-bottom: 22px;
+    }
+
+    .headd h1 {
+        font-size: 26px;
+        margin-bottom: 10px;
+    }
+
+    .headd p {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    .reg {
+        width: 100%;
+        padding: 22px 15px;
+        border-radius: 16px;
+    }
+
+    .reg table {
+        border-spacing: 0 15px;
+    }
+
+    .reg td {
+        display: block;
+        width: 100% !important;
+        font-size: 15px;
+    }
+
+    .reg td:first-child {
+        padding-bottom: 8px;
+    }
+
+    .reg td:last-child {
+        width: 100%;
+    }
+
+    .reg input[type="email"],
+    .reg input[type="password"] {
+        height: 44px;
+        font-size: 14px;
+    }
+
+    .register-btn {
+        font-size: 14px;
+        padding: 10px 20px;
+    }
+
+    .reg h4 {
+        font-size: 16px;
+    }
+
+    .or1,
+    .or2 {
+        width: 100%;
+        max-width: 250px;
+        font-size: 14px;
+    }
+
+    .or p {
+        font-size: 13px;
+    }
+}
+
+@media screen and (max-width: 375px) {
+    .bgreg {
+        padding: 25px 8px;
+    }
+
+    .reg {
+        padding: 20px 12px;
+    }
+
+    .headd h1 {
+        font-size: 23px;
+    }
+
+    .headd p {
+        font-size: 12px;
+    }
+
+    .reg td {
+        font-size: 14px;
+    }
+
+    .or1,
+    .or2 {
+        font-size: 13px;
+    }
+}

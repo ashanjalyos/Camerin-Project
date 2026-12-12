@@ -1,0 +1,285 @@
+
+/* =========================
+   COMMON GLOBAL SETTINGS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    overflow-x: hidden;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* =========================
+   COMMON HEADER / NAVBAR
+========================= */
+
+.main-header {
+    background: rgb(6, 6, 70);
+    border-radius: 0 0 15px 15px;
+    position: relative;
+    z-index: 1000;
+}
+
+.navbar {
+    padding: 10px 15px;
+}
+
+.navbar-brand {
+    gap: 12px;
+    color: white !important;
+}
+
+.logo {
+    width: 125px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.brand-name {
+    font-family: Georgia, serif;
+    font-size: 34px;
+    font-weight: bold;
+}
+
+.navbar-menu {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    list-style: none;
+    margin: 0 0 0 auto;
+    padding: 0;
+}
+
+.navbar-menu a {
+    color: white;
+    font-family: Georgia, serif;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.navbar-menu a:hover {
+    color: #39D353;
+}
+
+#menu-toggle {
+    display: none;
+}
+
+.menu-icon {
+    display: none;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+
+/* =========================
+   COMMON FOOTER
+========================= */
+
+footer {
+    background: #08083e;
+    color: white;
+    padding: 50px 0 20px;
+    
+}
+
+.footer-content {
+    line-height: 1.8;
+}
+
+.footer-content h4 {
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+.gradient-text {
+    background: linear-gradient(to right, #8CE043, #00C6FF);
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.footer-content p {
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.footer-content i {
+    color: #00d9ff;
+    margin-right: 8px;
+}
+
+.stay {
+    text-align: center;
+    margin-top: 40px;
+}
+
+.stay h5 {
+    font-weight: bold;
+}
+
+.stay p {
+    color: #aaa;
+    font-size: 12px;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 22px;
+    margin-top: 15px;
+}
+
+.social-icons a {
+    color: #00d9ff;
+    font-size: 23px;
+    transition: 0.3s;
+}
+
+.social-icons a:hover {
+    color: #39D353;
+    transform: translateY(-4px);
+}
+
+footer hr {
+    border-color: #777;
+    margin-top: 30px;
+}
+
+.copyright {
+    text-align: center;
+    color: #aaa;
+    font-size: 12px;
+    margin: 15px 0 0;
+}
+
+
+/* =========================
+   TABLET RESPONSIVE
+========================= */
+
+@media (max-width: 991px) {
+
+    .brand-name {
+        font-size: 27px;
+    }
+
+    .logo {
+        width: 95px;
+    }
+
+    .navbar-menu {
+        gap: 13px;
+    }
+
+    .navbar-menu a {
+        font-size: 13px;
+    }
+}
+
+
+/* =========================
+   MOBILE RESPONSIVE
+========================= */
+
+@media (max-width: 767px) {
+
+    /* Header */
+
+    .navbar {
+        padding: 10px 5px;
+    }
+
+    .brand-name {
+        font-size: 23px;
+    }
+
+    .logo {
+        width: 75px;
+        height: 42px;
+    }
+
+    .menu-icon {
+        display: block;
+        margin-right: 10px;
+    }
+
+    .navbar-menu {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: #060646;
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+        padding: 10px 0 18px;
+        border-radius: 0 0 15px 15px;
+    }
+
+    .navbar-menu li {
+        width: 100%;
+        text-align: center;
+        padding: 12px;
+    }
+
+    .navbar-menu a {
+        font-size: 15px;
+    }
+
+    #menu-toggle:checked ~ .navbar-menu {
+        display: flex;
+    }
+
+
+    /* Footer */
+
+    footer {
+        padding: 35px 0 15px;
+    }
+
+    .footer-content {
+        text-align: center;
+    }
+
+    .footer-content p {
+        font-size: 12px;
+    }
+
+    .stay {
+        margin-top: 30px;
+    }
+}
+
+
+/* =========================
+   SMALL MOBILE
+========================= */
+
+@media (max-width: 400px) {
+
+    .brand-name {
+        font-size: 19px;
+    }
+
+    .logo {
+        width: 65px;
+    }
+}

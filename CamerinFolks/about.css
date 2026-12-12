@@ -1,0 +1,323 @@
+
+:root {
+    --blue: #061e50;
+    --green: #68d832;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background: #f5f9ff;
+    color: #061e50;
+}
+
+.about-hero {
+    background:linear-gradient(90deg,rgba(7, 29, 73, 0.97) 30%, rgba(7, 29, 73, 0.65)),url("https://lh3.googleusercontent.com/gps-cs-s/ANWiy9Q72l6logoXtF6EbLFv3Qdlrn3jocXK2-e29InFs_w881FGpB_NcVyOUDCAmqNUewLtw_IkAiR78pmMi4WSSggji3t-FPFLzr29oIwU8e_xbp_l6rujjDxEQTYEC1jV0cbFQLA8=s1360-w1360-h1020-rw");
+    padding: 85px 20px;
+    color: white;
+    text-align: center;
+    border-radius: 25px;
+    margin-top: 15px;
+}
+
+.about-hero h1 {
+    font-size: 50px;
+    font-weight: 800;
+}
+
+.about-hero h1 span {
+    color: var(--green);
+}
+
+.about-hero p {
+    font-size: 18px;
+    margin-top: 15px;
+}
+
+.breadcrumb-area {
+    padding: 18px 0;
+}
+
+.breadcrumb-item a {
+    color: #1685d5;
+    text-decoration: none;
+}
+
+.breadcrumb-item.active {
+    color: #061e50;
+}
+
+.section-title {
+    font-size: 34px;
+    font-weight: 800;
+}
+
+.section-title span {
+    color: #55bd35;
+}
+
+.who-section {
+    padding: 55px 0;
+}
+
+.who-img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 20px 60px 20px 60px;
+    border: 5px solid #62d832;
+    transition: 0.4s;
+}
+
+.who-img:hover {
+    transform: scale(1.02);
+}
+
+.who-text {
+    line-height: 1.8;
+    font-size: 16px;
+    margin: 20px 0;
+}
+
+.read-btn {
+    display: inline-block;
+    padding: 11px 25px;
+    background: var(--green);
+    color: var(--blue);
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.read-btn:hover {
+    background: var(--blue);
+    color: white;
+}
+
+.mission-section {
+    background: #eaf4ff;
+    padding: 60px 0;
+}
+
+.mission-card {
+    background: white;
+    padding: 35px 25px;
+    text-align: center;
+    border-radius: 20px;
+    height: 100%;
+    box-shadow: 0 5px 20px #d5e3f5;
+    transition: 0.4s;
+}
+
+.mission-card:hover {
+    transform: translateY(-10px);
+}
+
+.mission-card i {
+    font-size: 45px;
+    color: #1685d5;
+}
+
+.mission-card h3 {
+    font-weight: bold;
+    margin: 18px 0;
+}
+
+.mission-card p {
+    line-height: 1.7;
+}
+
+.values-section {
+    padding: 60px 0;
+}
+
+.value-card {
+    background: white;
+    text-align: center;
+    padding: 30px 15px;
+    border-radius: 18px;
+    height: 100%;
+    box-shadow: 0 5px 18px #dce6f5;
+    transition: 0.3s;
+}
+
+.value-card:hover {
+    transform: translateY(-8px);
+    border-bottom: 4px solid var(--green);
+}
+
+.value-card i {
+    font-size: 38px;
+    color: #1385ce;
+}
+
+.value-card h5 {
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+.value-card p {
+    line-height: 1.6;
+}
+
+.why-section {
+    background: linear-gradient(120deg, #01104D, #093b6e);
+    color: white;
+    padding: 60px 0;
+}
+
+.why-section .section-title span {
+    color: var(--green);
+}
+
+.why-section p {
+    line-height: 1.8;
+}
+
+.why-img {
+    width: 100%;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 50px 15px 50px 15px;
+}
+
+.why-list {
+    list-style: none;
+    padding: 0;
+}
+
+.why-list li {
+    margin: 18px 0;
+    font-size: 17px;
+}
+
+.why-list i {
+    color: var(--green);
+    margin-right: 12px;
+}
+
+.learning-section {
+    padding: 60px 0;
+}
+
+.learning-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 5px 20px #dce6f5;
+    height: 100%;
+    transition: 0.4s;
+}
+
+.learning-card:hover {
+    transform: translateY(-8px);
+}
+
+.learning-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.learning-card h5 {
+    padding: 18px 18px 5px;
+    font-weight: bold;
+}
+
+.learning-card p {
+    padding: 0 18px 18px;
+    color: #53647e;
+    line-height: 1.7;
+}
+
+.about-cta {
+    background: linear-gradient(to bottom, #08083e, #02386e);
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+    border-radius: 55px 55px 0 0;
+    border-top: 6px solid #55dca0;
+}
+
+.about-cta h2 {
+    font-weight: bold;
+}
+
+.about-cta span {
+    color: var(--green);
+}
+
+.about-cta p {
+    margin: 18px 0 25px;
+}
+
+.about-cta .enroll-btn {
+    display: inline-block;
+    background: var(--green);
+    color: var(--blue);
+    padding: 10px 23px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.about-cta .enroll-btn:hover {
+    background: white;
+    color: var(--blue);
+}
+
+@media (max-width: 991px) {
+    .about-hero h1 {
+        font-size: 42px;
+    }
+}
+
+@media (max-width: 767px) {
+    .about-hero {
+        padding: 60px 15px;
+    }
+
+    .about-hero h1 {
+        font-size: 34px;
+    }
+
+    .about-hero p {
+        font-size: 16px;
+    }
+
+    .section-title {
+        font-size: 28px;
+    }
+
+    .who-section {
+        text-align: center;
+    }
+
+    .who-img {
+        height: 250px;
+        margin-bottom: 25px;
+    }
+
+    .why-section {
+        text-align: center;
+    }
+
+    .why-img {
+        height: 250px;
+        margin-top: 25px;
+    }
+
+    .why-list {
+        text-align: left;
+        display: inline-block;
+    }
+
+    .mission-card {
+        padding: 28px 18px;
+    }
+
+    .about-cta {
+        border-radius: 35px 35px 0 0;
+    }
+}
