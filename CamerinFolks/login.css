@@ -34,6 +34,7 @@ a {
     justify-content: center;
 }
 
+
 .headd {
     width: 47%;
     max-width: 750px;
@@ -106,6 +107,10 @@ a {
 
 .reg input[type="checkbox"] {
     cursor: pointer;
+}
+.reg input[type="checkbox"] {
+    margin-left: 5px;
+    vertical-align: middle;
 }
 
 .reg a {
